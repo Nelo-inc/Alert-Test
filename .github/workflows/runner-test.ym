@@ -1,12 +1,11 @@
-
 name: Runner Test
 
 on:
-  workflow_dispatch:
+workflow_dispatch:
 
 jobs:
-  test:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Check runner
-        run: echo "GitHub runner works!"
+test:
+runs-on: ubuntu-latest
+steps:
+- name: Check runner
+run: echo "GitHub runner works!"
